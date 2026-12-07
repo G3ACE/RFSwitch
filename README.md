@@ -4,7 +4,7 @@ A 4-way RF switch (one input, four selectable outputs OR four selectable inputs 
 
 The RF path is switched at 9–12 V, but the channel-select lines are plain 3.3 V
 logic, so the board can be driven directly from a Raspberry Pi Pico W (or any
-3.3 V source).
+3.3 V source). Actually you can use any logic levels up to the switched supply voltage as long as you have the right input voltage reference on the level translator. So it should be good for 5V logic levels too.
 
 * KiCad project: [RFSwitch/RFSwitch.kicad_pro](RFSwitch/RFSwitch.kicad_pro)
 * Schematic: [RFSwitch/RFSwitch.kicad_sch](RFSwitch/RFSwitch.kicad_sch)
