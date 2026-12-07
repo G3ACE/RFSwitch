@@ -1,0 +1,12 @@
+"# NanoVNA viewer snapshot 2026-12-07 13:57:27, 10000000-210000000 Hz, 101 points, average 4"
+# T1: Output 3 active - Thru Loss
+# T2: Input 3 VSWR
+# T3: Input 3 Return Loss
+# T1a: Output 1 Isolation
+# T1b: Output 2 Isolation
+# T1c: Output 4 Isolation
+marker,frequency_hz,relative_to,T1 S21 LOGMAG (dB),T2 S11 SWR,T3 S11 RL (dB),T1a S21 LOGMAG (dB),T1b S21 LOGMAG (dB),T1c S21 LOGMAG (dB)
+M1,28000000,,-2.55606,1.36426,16.2458,-44.7211,-44.3405,-44.8245
+M2,50000000,,-2.40595,1.30326,17.6104,-38.642,-38.2585,-38.7389
+M3,70000000,,-2.31335,1.22493,19.9055,-34.9161,-34.5147,-34.978
+M4,144000000,,-2.65036,1.27142,18.4532,-31.7404,-31.0181,-31.3695
