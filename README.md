@@ -40,7 +40,7 @@ Test Results using a NanoVNA - H4 and a 9V supply:
   <img src="test-results/4-way-RF-Switch_20261207_140051_window.png" alt="RFSwitch Test Results - Output 4 active" width="48%">
 </p>
 
-For testing I used my NanoVNA-H4 to measure the S-parameters of the switch. The results show that the switch works as expected, with good isolation between channels and fairly low insertion loss when a channel is selected. Software used is NanoVNA-Viewer from this repo: https://github.com/SimonAnnetts/NanoVNA-Grab
+For testing I used my NanoVNA-H4 to measure the S-parameters of the switch. The results show that the switch works as expected, with good isolation between channels and fairly low insertion loss when a channel is selected. Software used is NanoVNA-Viewer from this repo: https://github.com/G3ACE/NanoVNA-Grab
 
 ## Interfaces
 
